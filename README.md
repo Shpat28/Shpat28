@@ -1,9 +1,9 @@
 ![Welcome](https://vaxerski.xyz/github/TopGif.gif)
 
 ![Divider](https://vaxerski.xyz/github/aboutme2.gif)
-I
+I am a Front-End Developer and Graphic Designer based in Kosovo
 
-The system uses role-based access: students join with a student ID, while trainers have full access. When I'm not coding, I'm usually typing sweet messages to my cutie gf, listening to music, or gaming. That's me in a nutshell.<br/>
+<br/>
 <br/>
 
 
@@ -24,5 +24,5 @@ Well, I don't have to tell you all about them, but what I can tell you is that I
 ### Tech Stack  
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,react,docker,linux,php,laravel,python,selenium,figma" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,react,python,java,figma,canva" alt="Tech Stack Icons" />
 </div>
